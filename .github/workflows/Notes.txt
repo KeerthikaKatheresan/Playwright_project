@@ -1,0 +1,4 @@
+Git commands used are(on daily basis):
+git add -A
+git commit -m "Your message"
+git push
