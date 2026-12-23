@@ -2,3 +2,27 @@ Git commands used are(on daily basis):
 git add -A
 git commit -m "Your message"
 git push
+----
+How to raise pr & then merge:
+Do the changes in the req file
+git switch -c feature/<branch_name>
+git status
+git add -A
+git diff --cached
+git commit -m "Add browser context demo"
+git push -u origin/feature/<branch_name>
+Go to that page ->Open Pull requests.
+Select New pull request.
+Set as
+base: main
+compare: feature/my-change
+Add a title and description.
+Select Create pull request.
+Review, approve, and merge
+On the PR page:
+
+Review the changed files.
+Select Approve if your repository permits you to approve it.
+Select Merge pull request.
+Select Confirm merge.
+Optionally select Delete branch.
